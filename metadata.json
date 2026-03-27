@@ -1,0 +1,5 @@
+{
+  "name": "TubeClone",
+  "description": "A high-fidelity YouTube clone with responsive design, sidebar navigation, and video playback simulation.",
+  "requestFramePermissions": []
+}
